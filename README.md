@@ -1,4 +1,4 @@
-# The Simpsons App 💛💙💛
+# The Simpsons App 💛
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -9,19 +9,19 @@
 con el espíritu amarillo, el humor irreverente y todo el amor por Springfield 🍩💥  
 Su objetivo es aprender, experimentar y crear una app multiplataforma de personajes de *Los Simpsons*, consumiendo la API pública y aplicando buenas prácticas de diseño y arquitectura en Flutter.
 
-------------------------------------------------------------------------
+---
 
 ## 🚀 Tecnologías utilizadas
 
-- 💙 **Flutter 3.24+**
-- 🦋 **Dart**
-- 🧩 **Material Design 3**
-- 🌐 **HTTP Package**
-- 🖼️ **Cached Network Image**
-- ⏳ **Flutter Spinkit**
-- 📱 **iOS / Android / Web Compatible**
+- **Flutter 3.24+**
+- **Dart**
+- **Material Design 3**
+- **HTTP Package**
+- **Cached Network Image**
+- **Flutter Spinkit**
+- **iOS / Android / Web Compatible**
 
-------------------------------------------------------------------------
+---
 
 ## ✨ Funcionalidades principales
 
@@ -29,34 +29,51 @@ Su objetivo es aprender, experimentar y crear una app multiplataforma de persona
 - 🖼️ **Grilla de personajes** con cards visuales y nombres
 - 🍩 **Placeholder de imagen** con rosquilla cuando falla la carga
 - ⏳ **Animación de carga personalizada** con `SpinKit`
-- 📄 **Pantalla de detalle** de personaje (en desarrollo)
+- 📄 **Pantalla de detalle de personaje**, con imagen grande, nombre y descripción
 - 🧱 **Arquitectura limpia** con `models`, `services` y `widgets` reutilizables
 - 🎨 **Diseño cartoon-style**, colores Simpsons y sombra tipo caricatura
 - 🧠 **Preparada para futuras features:** favoritos, búsqueda y paginación
 
-------------------------------------------------------------------------
+---
 
-## 📂 Estructura del proyecto
+## 🧱 Refactor actual
+
+Tras el refactor más reciente, la app quedó modular y ordenada por responsabilidades:
 
 lib/
-├── models/  
-│   └── character.dart  
-├── services/  
-│   └── api_service.dart  
-├── widgets/  
-│   └── network_image_with_placeholder.dart  
-├── screens/  
-│   ├── characters_list_screen.dart  
-│   └── character_detail_screen.dart  
-├── theme/ *(pendiente de crear)*  
-│   └── app_theme.dart *(para definir colores globales y fuentes)*  
+├── models/
+│ └── character.dart
+├── services/
+│ └── api_service.dart
+├── widgets/
+│ ├── character_card.dart
+│ ├── character_grid.dart
+│ ├── network_image_with_placeholder.dart
+│ └── error_view.dart
+├── screens/
+│ ├── characters_list_screen.dart
+│ └── character_detail_screen.dart
+├── theme/
+│ └── app_theme.dart
+└── main.dart
 └── main.dart  
+
 
 assets/
 └── images/  
-  └── donut.jpg 🍩 (imagen fallback para errores de red)
+  └── `donut.jpg` 🍩 *(imagen fallback para errores de red)*
 
-------------------------------------------------------------------------
+---
+
+## 📸 Screenshots
+
+| Lista de personajes | Detalle del personaje |
+|:--------------------:|:---------------------:|
+| ![Lista](assets/screenshots/characters_list.png) | ![Detalle](assets/screenshots/character_detail.png) |
+
+💡 *Guardá tus capturas en `assets/screenshots/` y usá nombres descriptivos para mantener el repo ordenado.*
+
+---
 
 ## 🔧 Instalación y ejecución
 
@@ -82,32 +99,23 @@ open -a Simulator antes de ejecutar el proyecto.
 ## ☁️ API utilizada
 
 La app consume datos desde:
-👉 https://thesimpsonsapi.com/api/characters
+https://thesimpsonsapi.com/api/characters
 
 Ejemplo de endpoint paginado:
 https://thesimpsonsapi.com/api/characters?page=1
 
 ------------------------------------------------------------------------
 
-## 🎨 Diseño y estilo
+### 🎨 Diseño y estilo
 
-Inspirado en el mundo amarillo de Los Simpsons:
+Inspirado en el mundo amarillo de **Los Simpsons**:
 
-Amarillo: #FFEB3B
-
-Azul: #2196F3
-
-Rojo: #F44336
-
-Blanco: #FFFFFF
-
-Próximas mejoras visuales:
-
-Fondo de cielo con nubes ☁️
-
-Animaciones de entrada para las cards
-
-Botón “Volver” con forma de donut 🍩
+| Color | Código |
+|:------|:--------|
+| 🟡 Amarillo | `#FFEB3B` |
+| 🔵 Azul | `#2196F3` |
+| 🔴 Rojo | `#F44336` |
+| ⚪ Blanco | `#FFFFFF` |
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter_spinkit/flutter_spinkit.dart';
+import '../theme/app_theme.dart';
 
 class NetworkImageWithPlaceholder extends StatelessWidget {
   final String imageUrl;
@@ -23,9 +24,9 @@ class NetworkImageWithPlaceholder extends StatelessWidget {
       width: width,
       height: height,
       fit: fit,
-      placeholder: (context, url) => const Center(
+      placeholder: (context, url) => Center(
         child: SpinKitFadingCircle(
-          color: Colors.amber,
+          color: AppColors.yellow,
           size: 40.0,
         ),
       ),

@@ -45,7 +45,7 @@
 - [ ] Tipografía: “Simpsonfont” o fuente similar (buscar licencia/alternativas libres)
 - [ ] Fondo con nubes o patrón de cielo tipo intro Simpsons
 - [ ] AppBar con título amarillo y sombra azul
-- [x] Card de personaje con borde redondeado, sombra y separación (hecho)
+- [x] Card de personaje con borde redondeado, sombra y separación
 
 ---
 
@@ -76,7 +76,7 @@
 
 ## ✅ Tareas prácticas recomendadas (prioridad)
 - [ ] **Scroll infinito / paginación**: usar `next` de la respuesta y `ScrollController` para pedir `page+1` cuando el usuario llegue al final.
-- [ ] **Detalle:** Llamar al endpoint de character detail (si existe) y parsearlo; mejorar la UI del `CharacterDetailScreen`.
+- [ ] **Detalle:** mejorar la UI del `CharacterDetailScreen`.
 - [ ] **Mejora del `ApiService`:** wrapper que soporte retry/backoff y errores de red claros para mostrar mensajes amigables.
 - [ ] **Componentes reutilizables:** extraer Card/Avatar/Text styles a widgets y un tema global.
 - [ ] **Clase global de estilo:** `AppTheme` con colores, tipografías y tamaños (usar `ThemeData` y `TextTheme`).
